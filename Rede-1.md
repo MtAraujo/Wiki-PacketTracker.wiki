@@ -254,10 +254,3 @@ Ping na máquina 22(ping 192.168.10.21).
 **Link do arquivo do projeto do packet tracker**
 
 https://drive.google.com/file/d/1lBtbt4qtvXoqkoOn2bXB2mpJxCmi4YHm/view?usp=drive_link
-
-# Requisitos do Projeto 2:
-
-
-
-
-
