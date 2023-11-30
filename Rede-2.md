@@ -25,9 +25,16 @@ Entrando em **IP Configuration** configuraremos o ip do servidor, o ip escolhido
 
 Agora iremos na aba **Services** e clicaremos no menu **DHCP**. Nessa aba configuraremos o serviço **DHCP** que será o serviço de endereçamento automático onde colocaremos o gateway padrão e o dns que pode ser util no futuro, também configuraremos qual será o ip inicial que o servidor ira distribuir, o escolhido foi o ip **20.0.0.10**, as máquinas serão configuradas iniciando nesse numero de ip.
 
-![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/87d0e273-886b-43b9-8846-37616a6bee13)
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/6bd5e790-adfe-4b9d-95aa-646d1723a261)
 
+Depois de configurar o DHCP é só clicar em add e o servidor esta pronto.
 
+## Testando o serviço automático de endereçamento
 
+Colocaremos as 20 máquinas que utilizarão o serviço automático de endereçamento e utilizarei um **switch** para conectar as 20 máquinas ao servidor
 
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/20e0f379-acfc-47a0-a751-81cc2de02b5f)
 
+### Máquina 
+### Máquina 
+### Máquina 
