@@ -35,6 +35,106 @@ Colocaremos as 20 máquinas que utilizarão o serviço automático de endereçam
 
 ![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/20e0f379-acfc-47a0-a751-81cc2de02b5f)
 
-### Máquina 
-### Máquina 
-### Máquina 
+Agora iremos verificar se o serviço automático de endereçamento esta funcionando.
+
+### Máquina 1
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/f754974a-214b-4837-9afd-d61e325c1711)
+
+### Máquina 2
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/39d19139-fa63-475f-8d6f-c644d4595482)
+
+### Máquina 3
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/ecd39edb-147e-48c5-94ac-a33faae9a7b8)
+
+### Máquina 4
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/7d39ab89-97eb-41e3-b1ce-07bdcab543ea)
+
+### Máquina 5
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/aa56b969-d4a3-471a-a8bb-3c126e69002c)
+
+### Máquina 6
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/179fa89b-4af8-4fcf-9d05-68606c131575)
+
+### Máquina 7
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/68af2a3c-274d-43e1-8b48-cc2d58ef62c9)
+
+### Máquina 8
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/da54fad5-f081-49a2-ad88-f366be129ecd)
+
+### Máquina 9
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/9a74df59-7c4d-4e6a-86b9-c697e4dad408)
+
+### Máquina 10
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/a3624aeb-2003-47b1-a4a5-326bfc080ef4)
+
+### Máquina 11
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/05109c83-29a1-4fc4-a846-d361697c63ae)
+
+### Máquina 12
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/fddc6864-51ed-494f-b0ca-684203418a3c)
+
+### Máquina 13
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/62670218-e397-4e6a-b93b-62c2d695303b)
+
+### Máquina 14
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/cae49b58-a181-4bf6-a27a-cc341244d126)
+
+### Máquina 15
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/1c2af83f-7a1d-4309-af2d-5f13a3409937)
+
+### Máquina 16
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/2218ea56-c89f-4e97-9c48-2880ec516d69)
+
+### Máquina 17
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/a6126e39-d3d7-4ce4-b4ce-2fb2345f50e3)
+
+### Máquina 18
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/da12c0b8-b93b-4f7b-9452-48c26baf1aaa)
+
+### Máquina 19
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/493fda1a-03d3-4b52-ad9d-4af8ba31ae18)
+
+### Máquina 20
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/fdafa4ad-91b8-4165-83c6-69b691e50817)
+
+## Utilizando o comando ping para testar conexão
+
+### Máquina 20 ping na máquina 1(20.0.0.10) 
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/7582eb1e-f4ea-4a65-8642-3e9146a35e0f)
+
+### Máquina 20 ping no servidor(20.0.0.1)
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/6f486752-1d96-41bb-968c-dedea7b63376)
+
+## Construindo a rede sem fio
+
+Pegaremos 2 roteadores wireless e 5 laptops na aba de devices no packet tracker.
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/130afcfb-5b62-4faf-ae8a-e8a267d48c79)
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/21e7025e-cc57-43bc-ba00-dbe889919512)
+
+Nesta imagem os roteadores ja estão conectados, mas ensinarei a configura-los em seguida
+
+
