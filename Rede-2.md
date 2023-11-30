@@ -1,28 +1,26 @@
-2) Na Empresa EHNOS, o proprietário “É o cara” gostou muito do seu trabalho e toda a rede
-está funcionando perfeitamente! A empresa cresceu tanto que agora tem FILIAIS! E
-NOVAMENTE o proprietário quer contar com você para ampliar a rede!!!
-A empresa agora conta com um novo prédio que agora é uma filial! E ele pediu para
-você que quer uma nova rede no segundo prédio com novamente 25 computadores.
-Ele confia no seu trabalho, e quer comunicação total entre os dois prédios! Ou seja,
-você deve colocar todas as duas redes comunicando uma com a outra. Ele é ambicioso e quer
-os dois prédios com internet! Compartilhando arquivos! E dois ambientes para reuniões com
-roteadores sem fio.
-Lembre-se! As duas redes usam IP diferentes!
 
-Como fazer para conectar os dois prédios?
-Tome nota:
+# Requisitos do Projeto 2:
 
-a) Mais 20 computadores, sendo 1 com serviço de endereços automáticos para
+25 computadores, 5 sem fio classe B e 20 com serviço automático de endereçamento de classe A
+2 ambientes com roteadores sem fio
+Conexão com a rede 1 
 
-esta nova rede, e mais 2 roteadores WiFi.
+## Serviço automático de endereçamento de Classe A
+ 
+Para fazer o serviço automático de endereçamento usaremos um servidor DHCP
 
-b) Dos 20 computadores, 15 são computadores e 5 são por Wifi (notebooks).
-c) Dos 20 computadores, 15 com IP Classe A, e 5 com WiFi classe B.
-d) Realizar os testes de Ping entre todos os novos computadores e descrever os
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/a1e8ff89-18b5-443d-838a-55269f23106d)
 
-resultados (Resposta ou Tempo Esgotado).
+Clicando no servidor a janela de configuração ira ser aberta.
 
-e) Entre em modo simulação, realize os testes de Ping entre todos os novos
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/f4bf0833-5698-4c08-8d96-e6850eaf3c03)
 
-computadores e descrever os resultados.
+Agora iremos na aba **Desktop** e abriremos o menu de **IP Configuration**.
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/491b44fc-252e-4094-80ee-28573003d0f9)
+
+Entrando em **IP Configuration** configuraremos o ip do servidor, o ip escolhido de classe A foi o **20.0.0.1** com a mascara de rede de classe A **255.0.0.0.** e gateway padrão **20.0.0.2**.
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/a68ba579-ebcf-4947-9bc5-483e398a7934)
+
 
