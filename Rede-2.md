@@ -165,7 +165,7 @@ Clique no modulo **PT-LAPTOP-NM-1W-AC** que será a nova placa wireless do lapto
 
 ![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/3d7c5d40-007c-4a6a-bb15-7b49dbc0a903)
 
-Agora vá na aba config e clique em Wireless0. Em SSID você vai colocar o nome escolhido para sua rede(o nome da minha rede é EHNOS ENTERPRISE 2) e em Authentication você vai selecionar WPA2-PSK e colocar a senha escolhida(a minha senha é "ehnos123")
+Agora vá na aba config e clique em Wireless0. Em SSID você vai colocar o nome escolhido para sua rede(o nome da minha rede é EHNOS ENTERPRISE 2) e em Authentication você vai selecionar WPA2-PSK e colocar a senha escolhida em **PSK Pass Phrase**(a minha senha é "ehnos123")
 
 ![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/0b8c52af-6c7b-43cc-a150-8d0495dc0344)
 
