@@ -161,7 +161,7 @@ Após desligar o laptop retire a placa de rede do mesmo para poder colocar a nov
 
 ![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/94998c7b-77ad-44d5-8942-f786387d065f)
 
-Clique no modulo **PT-LAPTOP-NM-1W-AC** que será a nova placa wireless do laptop, depois é só ligar o laptop.
+Clique no modulo **PT-LAPTOP-NM-1W-AC** que será a nova placa wireless do laptop e arraste para o local onde a placa antiga se encontrava, depois é só ligar o laptop.
 
 ![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/3d7c5d40-007c-4a6a-bb15-7b49dbc0a903)
 
