@@ -175,7 +175,7 @@ Clicando no router, o menu de configuração será aberto.
 
 ![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/d2ff0975-6c18-494c-a14d-e2efb8510456)
 
-Entraremos no menu config e clicaremos na primeira porta gigabit do router que é a GigabitEthernet0/0.
+Entraremos no menu config e clicaremos na primeira porta gigabit do router que é a GigabitEthernet0/0 e selecionaremos Port Status para ligar a porta(faça isso com todas as outras portas que forem ser utilizadas). 
 
 ![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/a793caa1-acbc-4d52-a97d-04bccb536dd4)
 
