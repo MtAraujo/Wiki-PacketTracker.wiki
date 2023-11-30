@@ -1,7 +1,7 @@
 
 # Requisitos do Projeto 2:
 
-25 computadores, 5 sem fio classe B e 20 com serviço automático de endereçamento de classe A
+25 máquinas, 5 sem fio classe B e 20 com serviço automático de endereçamento de classe A
 2 ambientes com roteadores sem fio
 Conexão com a rede 1 
 
@@ -22,5 +22,12 @@ Agora iremos na aba **Desktop** e abriremos o menu de **IP Configuration**.
 Entrando em **IP Configuration** configuraremos o ip do servidor, o ip escolhido de classe A foi o **20.0.0.1** com a mascara de rede de classe A **255.0.0.0.** e gateway padrão **20.0.0.2**.
 
 ![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/a68ba579-ebcf-4947-9bc5-483e398a7934)
+
+Agora iremos na aba **Services** e clicaremos no menu **DHCP**. Nessa aba configuraremos o serviço **DHCP** que será o serviço de endereçamento automático onde colocaremos o gateway padrão e o dns que pode ser util no futuro, também configuraremos qual será o ip inicial que o servidor ira distribuir, o escolhido foi o ip **20.0.0.10**, as máquinas serão configuradas iniciando nesse numero de ip.
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/87d0e273-886b-43b9-8846-37616a6bee13)
+
+
+
 
 
