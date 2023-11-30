@@ -1,0 +1,95 @@
+### Requisitos do Projeto:
+
+25 Computadores - 10 computadores configurados em Classe A, 10 computadores em Classe B e 5 computadores em Classe C.
+2 HUB's e 3 Switch's para conectar a rede
+
+## Classe A
+
+Iniciaremos configurando os computadores de classe A.
+
+Começamos selecionando a aba de end devices no packet tracker para colocarmos máquinas no projeto.
+
+
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/75055d59-c7b2-4c40-ab30-7ce1881e1129)
+
+Em seguida colocamos as 10 primeiras máquinas no projeto.
+
+
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/fad8aa6e-35bb-49e9-9659-bbfa3801dd41)
+
+Agora iremos configurar o ip das máquinas e como essas 10 primeiras serão de classe A o ip escolhido foi o **10.0.0.0** com a máscara de rede classe A sendo **255.0.0.0** e o ip inicial será **10.0.0.50**.
+
+# Máquina 1 
+
+Clicando na máquina escolhida uma tela de configuração irá aparecer.
+
+
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/5ffd750b-af79-42f0-85a8-b2f8aecebe72)
+
+Irei até a aba **Desktop** e selecionar o menu **IP Configuration**.
+
+
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/eedd8faa-2387-4549-9978-57ae517a26ab)
+ 
+Dentro do menu é só colocar o ip, a máscara de rede da classe A e eu coloquei um gateway padrão mas ele só vai ser utilizado no futuro.
+
+
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/d205b191-1da5-49a9-801c-73a53ce79761)
+
+Agora é só repetir o processo no resto das máquinas
+
+# Máquina 2
+# Máquina 3
+# Máquina 4
+# Máquina 5
+# Máquina 6
+# Máquina 7
+# Máquina 8
+# Máquina 9
+# Máquina 10
+
+HUB
+
+SWITCH
+
+## Classe B
+
+Agora iremos colocar mais 10 máquinas para configurar a Classe B.
+
+
+Agora iremos configurar o ip das máquinas e como essas 10 serão de classe B o ip escolhido foi o **152.13.1.0** e o ip inicial será **152.13.1.20**.
+
+# Máquina 11
+# Máquina 12
+# Máquina 13
+# Máquina 14
+# Máquina 15
+# Máquina 16
+# Máquina 17
+# Máquina 18
+# Máquina 19
+# Máquina 20
+
+
+## Classe C
+
+Agora iremos colocar as últimas 5 máquinas requisitadas pelo cliente para configurar a Classe C.
+
+
+
+# Máquina 21
+# Máquina 22
+# Máquina 23
+# Máquina 24
+# Máquina 25
+
+
+
+
+
+
