@@ -195,6 +195,8 @@ Essa porta foi conectada no switch que possui as maquinas da classe A, por isso 
 
 Agora todos as máquinas estão conectadas localmente e testaremos isso utilizando o comando ping para testar a conexão com as outras maquinas.
 
+## Utilizando o comando ping para testar conexões
+
 ### Máquina 1
 
 Para utilizar o CMD nas máquinas no packet tracker entre no menu Desktop da máquina e selecione a opção **Command Prompt**
