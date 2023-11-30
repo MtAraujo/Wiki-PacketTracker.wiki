@@ -19,11 +19,11 @@ Agora iremos na aba **Desktop** e abriremos o menu de **IP Configuration**.
 
 ![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/491b44fc-252e-4094-80ee-28573003d0f9)
 
-Entrando em **IP Configuration** configuraremos o ip do servidor, o ip escolhido de classe A foi o **20.0.0.1** com a mascara de rede de classe A **255.0.0.0.** e gateway padrão **20.0.0.2**.
+Entrando em **IP Configuration** configuraremos o ip do servidor, o ip escolhido de classe A foi o **20.0.0.1** com a máscara de rede de classe A **255.0.0.0.** e gateway padrão **20.0.0.2**.
 
 ![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/a68ba579-ebcf-4947-9bc5-483e398a7934)
 
-Agora iremos na aba **Services** e clicaremos no menu **DHCP**. Nessa aba configuraremos o serviço **DHCP** que será o serviço de endereçamento automático onde colocaremos o gateway padrão e o dns que pode ser util no futuro, também configuraremos qual será o ip inicial que o servidor ira distribuir, o escolhido foi o ip **20.0.0.10**, as máquinas serão configuradas iniciando nesse numero de ip.
+Agora iremos na aba **Services** e clicaremos no menu **DHCP**. Nessa aba configuraremos o serviço **DHCP** que será o serviço de endereçamento automático onde colocaremos o gateway padrão e o dns que pode ser útil no futuro, também configuraremos qual será o ip inicial que o servidor irá distribuir, o escolhido foi o ip **20.0.0.10**, as máquinas serão configuradas iniciando nesse número de ip.
 
 ![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/6bd5e790-adfe-4b9d-95aa-646d1723a261)
 
@@ -35,7 +35,7 @@ Colocaremos as 20 máquinas que utilizarão o serviço automático de endereçam
 
 ![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/20e0f379-acfc-47a0-a751-81cc2de02b5f)
 
-Agora iremos verificar se o serviço automático de endereçamento esta funcionando.
+Agora iremos verificar se o serviço automático de endereçamento está funcionando.
 
 ### Máquina 1
 
@@ -129,12 +129,47 @@ Agora iremos verificar se o serviço automático de endereçamento esta funciona
 
 ## Construindo a rede sem fio
 
-Pegaremos 2 roteadores wireless e 5 laptops na aba de devices no packet tracker.
+Pegamos 2 roteadores wireless e 5 laptops na aba de devices no packet tracker.
 
 ![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/130afcfb-5b62-4faf-ae8a-e8a267d48c79)
 
 ![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/21e7025e-cc57-43bc-ba00-dbe889919512)
 
-Nesta imagem os roteadores ja estão conectados, mas ensinarei a configura-los em seguida
+Nesta imagem os roteadores já estão configurados, mas ensinarei a configura-los em seguida.
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/324ffa0b-5d76-4413-9138-839577387b28)
+
+Clique em um roteador para abrir o menu de configurações e vá na aba config e clique no menu lan.
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/d6f5bf0c-a82a-44bc-b7f6-52ef7789f774)
+
+Nessa aba você irá configurar o ip do roteador para que ele seja distribuído para as máquinas que se conectarem no roteador, o ip de classe B escolhido foi o **152.13.4.1** com a mascara de rede de classe B **255.255.0.0**, em seguida iremos para a aba wireless para configurar o nome da rede wireless(SSID) e a senha(WPA2-PSK).
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/089c7dcf-3fa8-4043-9cb5-d7f58c6ec959)
+
+O nome da rede é **EHNOS ENTERPRISE 2** e a senha é **ehnos123**(EHNOS ENTERPRISE 2 porque é o segundo roteador, o primeiro roteador é a EHNOS ENTERPRISE)
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/3b8c6eb7-7940-498b-8bd0-f2164b6f6a87)
+
+### Conectando o laptop na rede wireless.
+
+Para conectar o laptop na rede wireless você vai ter q trocar a placa de rede dele, clique no laptop e desligue-o clicando no botão acima da linha verde que existe nele.
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/b568b298-18ae-4c05-82a5-9169210a8c75)
+
+Após desligar o laptop retire a placa de rede do mesmo para poder colocar a nova placa(Clique e arraste a placa de rede para fora).
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/94998c7b-77ad-44d5-8942-f786387d065f)
+
+Clique no modulo **PT-LAPTOP-NM-1W-AC** que será a nova placa wireless do laptop, depois é só ligar o laptop.
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/3d7c5d40-007c-4a6a-bb15-7b49dbc0a903)
+
+Agora vá na aba config e clique em Wireless0. Em SSID você vai colocar o nome escolhido para sua rede(o nome da minha rede é EHNOS ENTERPRISE 2) e em Authentication você vai selecionar WPA2-PSK e colocar a senha escolhida(a minha senha é "ehnos123")
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/0b8c52af-6c7b-43cc-a150-8d0495dc0344)
+
+
+
 
 
