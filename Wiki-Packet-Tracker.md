@@ -1,4 +1,4 @@
-# Requisitos do Projeto:
+# Requisitos do Projeto 1:
 
 25 Computadores - 10 computadores configurados em Classe A, 10 computadores em Classe B e 5 computadores em Classe C.
 2 HUB's e 3 Switch's para conectar a rede
@@ -250,6 +250,13 @@ Ping na máquina 11(ping 152.13.1.20).
 Ping na máquina 22(ping 192.168.10.21).
 
 ![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/0ca8c583-4ea5-4ca9-8140-770f742f015b)
+
+**Link do arquivo do projeto do packet tracker**
+
+https://drive.google.com/file/d/1lBtbt4qtvXoqkoOn2bXB2mpJxCmi4YHm/view?usp=drive_link
+
+# Requisitos do Projeto 2:
+
 
 
 
