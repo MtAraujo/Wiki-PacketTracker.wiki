@@ -1,9 +1,9 @@
 
 # Requisitos do Projeto 2:
 
-25 máquinas, 5 sem fio classe B e 20 com serviço automático de endereçamento de classe A
-2 ambientes com roteadores sem fio
-Conexão com a rede 1 
+* 25 máquinas, 5 sem fio classe B e 20 com serviço automático de endereçamento de classe A
+* 2 ambientes com roteadores sem fio
+* Conexão com a rede 1 
 
 ## Serviço automático de endereçamento de Classe A
  
