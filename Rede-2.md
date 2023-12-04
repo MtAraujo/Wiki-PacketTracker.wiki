@@ -201,6 +201,19 @@ Ligue os routers através da entrada **serial 0/3/0** nos dois routers.
 
 ![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/f53bd937-ab7c-4422-965b-f0d3fa3e34dc)
 
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/7a0d6385-cd03-4781-91c4-3252be62ffc1)
+
+Agora é só testar a conexão com os pings.
+
+## Pingando a rede 1
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/f387d91f-c459-4474-81e4-3a19aeb2965a)
+
+# Rede completa
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/1a18a34d-e084-4440-9c10-269ec53c1e7d)
+
+
 
 
 
