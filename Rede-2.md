@@ -169,6 +169,47 @@ Agora vá na aba config e clique em Wireless0. Em SSID você vai colocar o nome 
 
 ![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/0b8c52af-6c7b-43cc-a150-8d0495dc0344)
 
+Agora é só conectar as máquinas com um Router para fazer uma rede LAN que nem fizemos na primeira rede.
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/4d298f4b-fa3b-4100-82f2-ca50fd76359e)
+
+## Pingando na rede 2 para verificar as conexões.
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/551d5dbc-271d-42f6-bfb9-6c73f1103ee3)
+
+Só falta conectar uma rede na outra, faremos isso agora. Iniciaremos desligando os routers para instalarmos uma placa com entrada serial. Pegaremos a placa HWIC-2T(Só arrastar para o slot). Ao finalizar é só ligar o router novamente.
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/e427e14e-4fa4-4ef5-a101-92ea78084da8)
+
+Agora iremos configurar a porta serial de cada roteador. Clique no roteador, entre na aba config e vá em **Serial 0/3/0** e coloque o ip **200.100.10.1** e marque a caixa ON para ligar a porta. Agora repita o processo no segundo router.
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/6197150c-6a68-4aad-beec-a2edc30bf046)
+
+Vá em RIP ainda no menu config e insira os endereços de ip das redes que foram criadas(**10.0.0.0, 152.13.0.0, 192.168.10.0 e 200.100.10.0** no primeiro router e **20.0.0.0, 128.0.0.0, 200.100.10.0** no segundo router).
+
+Primeiro router
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/1e8e51b3-ac94-442b-940f-f6fd37e4dea7)
+
+Segundo router
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/d28a498a-eb0f-4421-936f-4498a5c69f34)
+
+Agora é só conectar as portas seriais. Usaremos o cabo **Serial DTE** para fazer as conexões(Cabo marcado em vermelho).
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/d1e3bb8f-1491-424f-9352-9327cebf9836)
+
+Ligue os routers através da entrada **serial 0/3/0** nos dois routers.
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/f53bd937-ab7c-4422-965b-f0d3fa3e34dc)
+
+
+
+
+
+
+
+
+
+
 
 
 
