@@ -69,6 +69,21 @@ Agora é só repetir o processo no resto das máquinas
 
 ![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/a7f3fda6-0042-444f-9df6-093441a4afb4)
 
+Para conectar as máquinas com fio vá no menu e clique no ícone de raio.
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/0fdecfe8-e2f6-4787-a097-9b46aa89cd93)
+
+Clique no outro raio que aparece depois que você clica no ícone de raio. Ele vai fazer as conexões automáticas escolhendo o tipo ideal de cabo que vai ser utilizado para conectar as máquinas.
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/df44a7a8-f6c4-4667-a6af-af2d0963bcc9)
+
+Agora clique em uma máquina e em seguida clique na máquina que você deseja conectar.
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/78b36927-3534-44cc-9326-e60dfec1d6ea)
+
+Pronto! Agora repita este processo com as outras máquinas.
+
+![image](https://github.com/MtAraujo/Wiki-PacketTracker/assets/70243609/e57cbf2a-e652-48d0-9039-1c9657bed856)
 
 Para conectar essas máquinas utilizei 2 HUB'S que no menu de **Network Devices** você encontra a aba de **Routers**.
 
