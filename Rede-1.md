@@ -3,6 +3,19 @@
 25 Computadores - 10 computadores configurados em Classe A, 10 computadores em Classe B e 5 computadores em Classe C.
 2 HUB's e 3 Switch's para conectar a rede
 
+
+Quais os equipamentos necessários?
+Na primeira rede foi utilizado 1 router, 3 switchs e 2 hubs e na segunda rede foi utilizado 1 router, 2 roteadores wifi, 1 servidor dhcp e 1 switch
+
+Qual o tipo de cabo que deve ser usado para este tipo de rede?
+cabo de rede categoria 6 para fazer as conexões locais e um cabo de fibra optica para conectar os predios
+
+Qual sistema operacional as máquinas utilizarão?
+Linux
+
+Qual a configuração de rede que cada máquina deve possuir?
+Cada máquina devera ter ip, máscara de rede e um gateway para conseguir se comunicar com as outras máquinas
+
 # Classe A
 
 Iniciaremos configurando os computadores de classe A.
